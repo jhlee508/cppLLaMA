@@ -1,0 +1,7 @@
+model/
+data/
+obj/
+
+main
+*.o
+*.out
